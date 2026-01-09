@@ -1,0 +1,149 @@
+/* Main container - full screen with gradient background */
+.counter-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #eff6ff, #e0e7ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* White card that holds all counter content */
+.counter-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 28rem;
+}
+
+/* Counter title at the top */
+.counter-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 2rem;
+}
+
+/* Box that displays the current count */
+.count-display {
+  background: #eef2ff;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Label above the count number */
+.count-label {
+  color: #4b5563;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* The large count number */
+.count-value {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+/* Container for step input section */
+.step-container {
+  margin-bottom: 1.5rem;
+}
+
+/* Label for step input */
+.step-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+/* Step input field */
+.step-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Step input focus state */
+.step-input:focus {
+  outline: none;
+  border: 2px solid #4f46e5;
+}
+
+/* Hint text below step input */
+.step-hint {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+/* Grid layout for buttons (2 columns) */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+/* Base button styles */
+.btn {
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+  font-size: 1rem;
+}
+
+/* Button hover effect - moves up slightly */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Increment button - green */
+.btn-increment {
+  background: #22c55e;
+}
+
+.btn-increment:hover {
+  background: #16a34a;
+}
+
+/* Decrement button - red */
+.btn-decrement {
+  background: #ef4444;
+}
+
+.btn-decrement:hover {
+  background: #dc2626;
+}
+
+/* Reset button - gray */
+.btn-reset {
+  background: #6b7280;
+}
+
+.btn-reset:hover {
+  background: #4b5563;
+}
+
+/* Double button - purple */
+.btn-double {
+  background: #a855f7;
+}
+
+.btn-double:hover {
+  background: #9333ea;
+}
